@@ -1,0 +1,100 @@
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f4f6fb;
+line-height:1.6;
+}
+
+.hero{
+background:linear-gradient(135deg,#0a3d62,#1e90ff);
+color:white;
+padding:90px 20px;
+text-align:center;
+}
+
+.hero h1{
+font-size:44px;
+margin-bottom:10px;
+}
+
+.cta{
+display:inline-block;
+margin-top:20px;
+padding:12px 25px;
+background:white;
+color:#0a3d62;
+text-decoration:none;
+border-radius:6px;
+font-weight:bold;
+}
+
+nav{
+background:#0a3d62;
+text-align:center;
+padding:12px;
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+section{
+max-width:1100px;
+margin:auto;
+padding:60px 20px;
+}
+
+h2{
+text-align:center;
+color:#0a3d62;
+margin-bottom:35px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 12px rgba(0,0,0,0.1);
+}
+
+.brand-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
+gap:20px;
+text-align:center;
+}
+
+.brand{
+background:white;
+padding:20px;
+border-radius:8px;
+box-shadow:0 3px 8px rgba(0,0,0,0.1);
+font-weight:bold;
+}
+
+.whatsapp{
+display:inline-block;
+margin-top:20px;
+background:#25D366;
+color:white;
+padding:12px 22px;
+text-decoration:none;
+border-radius:5px;
+}
+
+footer{
+background:#0a3d62;
+color:white;
+text-align:center;
+padding:20px;
+}
